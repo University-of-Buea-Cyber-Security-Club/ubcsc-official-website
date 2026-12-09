@@ -1,0 +1,5 @@
+node_modules/
+recup_dir.*/
+photorec.se2
+.DS_Store
+.env
