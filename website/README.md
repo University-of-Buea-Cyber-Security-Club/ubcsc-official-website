@@ -76,7 +76,6 @@ event filter tabs, gallery lightbox and client-side form validation.
 
 | File | Use |
 | --- | --- |
-| `assets/icons/logo-master.png` | Original 1254px master (do not edit) |
 | `assets/icons/logo.png` | 384px optimised mark — hero, CTA |
 | `assets/icons/logo-sm.png` | 96px mark — header, footer, caption |
 | `assets/icons/favicon-32.png` | Browser favicon |
