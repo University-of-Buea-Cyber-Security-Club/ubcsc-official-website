@@ -1,0 +1,1070 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Activities &amp; Events — UB CSC | University of Buea Cybersecurity Club</title>
+    <meta
+      name="description"
+      content="Explore UB CSC activities and events: hands-on workshops, CTF competitions, awareness outreach and research projects at the University of Buea."
+    />
+    <meta name="theme-color" content="#050A14" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Activities &amp; Events — UB CSC" />
+    <meta
+      property="og:description"
+      content="Workshops, CTF competitions, outreach and research — see what UB CSC is doing next."
+    />
+    <meta property="og:image" content="assets/img/activities-hero.jpg" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Flag JS early so scroll-reveal styles only apply when JS can run -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+
+  <body class="bg-white">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-navy-900 focus:shadow-card"
+      >Skip to content</a
+    >
+
+    <!-- ============================================================
+         HEADER
+    ============================================================= -->
+    <header data-header class="site-header">
+      <div class="container-x flex h-[76px] items-center justify-between gap-4">
+        <!-- Logo -->
+        <a href="index.html" class="flex shrink-0 items-center gap-2.5" aria-label="UB CSC — home">
+          <img src="assets/icons/logo-sm.png" alt="" width="96" height="96" class="h-10 w-10 shrink-0 select-none" />
+          <span class="leading-none">
+            <span class="block font-display text-[17px] font-extrabold tracking-tight text-white">UB CSC</span>
+            <span class="mt-1 block text-[8px] font-medium uppercase leading-[1.25] tracking-[0.13em] text-slate-400"
+              >University of Buea<br />Cybersecurity Club</span
+            >
+          </span>
+        </a>
+
+        <!-- Desktop navigation -->
+        <nav aria-label="Primary" class="hidden lg:block">
+          <ul class="flex items-center">
+            <li>
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+
+            <li class="nav-item relative" data-nav-item>
+              <button type="button" class="nav-link" data-nav-toggle aria-haspopup="true" aria-expanded="false">
+                About
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-panel" role="group">
+                <a href="about.html">About Us</a>
+                <a href="leadership.html">Leadership &amp; Members</a>
+                <a href="about.html#structure">Our Structure</a>
+              </div>
+            </li>
+
+            <li class="nav-item relative" data-nav-item>
+              <button type="button" class="nav-link is-current" data-nav-toggle aria-haspopup="true" aria-expanded="false">
+                Activities
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-panel" role="group">
+                <a href="activities.html" aria-current="page">Activities</a>
+                <a href="activities.html#events">Events &amp; Gallery</a>
+                <a href="learning.html">Learning &amp; Research</a>
+              </div>
+            </li>
+
+            <li class="nav-item relative" data-nav-item>
+              <button type="button" class="nav-link" data-nav-toggle aria-haspopup="true" aria-expanded="false">
+                Learning
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-panel" role="group">
+                <a href="learning.html">Learning Tracks</a>
+                <a href="learning.html#resources">Resources</a>
+                <a href="learning.html#research">Research &amp; Projects</a>
+              </div>
+            </li>
+
+            <li class="nav-item relative" data-nav-item>
+              <button type="button" class="nav-link" data-nav-toggle aria-haspopup="true" aria-expanded="false">
+                Members
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-panel" role="group">
+                <a href="leadership.html">Current Executives</a>
+                <a href="leadership.html#past">Past Presidents</a>
+                <a href="membership.html">Become a Member</a>
+              </div>
+            </li>
+
+            <li><a href="partnerships.html" class="nav-link">Partnerships</a></li>
+            <li><a href="news.html" class="nav-link">News</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-primary btn-sm hidden sm:inline-flex" target="_blank" rel="noopener">
+            Join Us
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+
+          <!-- Mobile menu toggle -->
+          <button
+            type="button"
+            class="inline-grid h-10 w-10 place-items-center rounded-full border border-white/10 text-white transition hover:bg-white/10 lg:hidden"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <svg data-icon-open class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+            <svg data-icon-close class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div
+        id="mobile-menu"
+        data-mobile-menu
+        class="hidden h-[calc(100dvh-76px)] overflow-y-auto border-t border-white/[0.06] bg-ink lg:hidden"
+      >
+        <nav aria-label="Mobile" class="container-x pb-8 pt-2">
+          <a href="index.html" class="mobile-link">Home</a>
+
+          <details class="group border-b border-white/[0.06]">
+            <summary class="mobile-link cursor-pointer list-none">
+              About
+              <svg class="h-4 w-4 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-3 pl-3">
+              <a href="about.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">About Us</a>
+              <a href="leadership.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Leadership &amp; Members</a>
+              <a href="about.html#structure" class="block py-2.5 text-sm text-slate-400 hover:text-white">Our Structure</a>
+            </div>
+          </details>
+
+          <details class="group border-b border-white/[0.06]" open>
+            <summary class="mobile-link cursor-pointer list-none">
+              Activities
+              <svg class="h-4 w-4 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-3 pl-3">
+              <a href="activities.html" aria-current="page" class="block py-2.5 text-sm text-white">Activities</a>
+              <a href="activities.html#events" class="block py-2.5 text-sm text-slate-400 hover:text-white">Events &amp; Gallery</a>
+              <a href="learning.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Learning &amp; Research</a>
+            </div>
+          </details>
+
+          <details class="group border-b border-white/[0.06]">
+            <summary class="mobile-link cursor-pointer list-none">
+              Learning
+              <svg class="h-4 w-4 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-3 pl-3">
+              <a href="learning.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Learning Tracks</a>
+              <a href="learning.html#resources" class="block py-2.5 text-sm text-slate-400 hover:text-white">Resources</a>
+              <a href="learning.html#research" class="block py-2.5 text-sm text-slate-400 hover:text-white">Research &amp; Projects</a>
+            </div>
+          </details>
+
+          <details class="group border-b border-white/[0.06]">
+            <summary class="mobile-link cursor-pointer list-none">
+              Members
+              <svg class="h-4 w-4 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-3 pl-3">
+              <a href="leadership.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Current Executives</a>
+              <a href="leadership.html#past" class="block py-2.5 text-sm text-slate-400 hover:text-white">Past Presidents</a>
+              <a href="membership.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Become a Member</a>
+            </div>
+          </details>
+
+          <a href="partnerships.html" class="mobile-link">Partnerships</a>
+          <a href="news.html" class="mobile-link">News</a>
+          <a href="contact.html" class="mobile-link">Contact</a>
+
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-primary btn-md mt-6 w-full" target="_blank" rel="noopener">
+            Join Us
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============================================================
+           PAGE HERO
+      ============================================================= -->
+      <section class="relative isolate overflow-hidden bg-ink">
+        <div class="absolute inset-0 -z-10">
+          <img
+            src="assets/img/activities-hero.jpg"
+            alt=""
+            class="h-full w-full object-cover object-center"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/90 to-ink/35"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/25 to-ink/60"></div>
+          <div class="hero-grid absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_65%_45%,black,transparent_75%)]"></div>
+          <div class="absolute -right-24 top-0 h-[420px] w-[420px] rounded-full bg-brand-600/25 blur-[120px]"></div>
+        </div>
+
+        <div class="container-x relative py-16 sm:py-20 lg:py-[92px]">
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-2 text-[12.5px] text-slate-400">
+              <li>
+                <a href="index.html" class="flex items-center gap-1.5 transition hover:text-white">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m3.5 10.6 8.5-7 8.5 7V20a1 1 0 0 1-1 1h-5v-6h-5v6h-5a1 1 0 0 1-1-1v-9.4Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Home
+                </a>
+              </li>
+              <li aria-hidden="true" class="text-slate-600">
+                <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 5 7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </li>
+              <li><span class="font-medium text-white" aria-current="page">Activities</span></li>
+            </ol>
+          </nav>
+
+          <h1
+            class="mt-6 font-display text-[44px] font-extrabold leading-[1.04] tracking-tight text-white text-shadow-hero sm:text-[56px] lg:text-[68px]"
+          >
+            Activities <span class="text-brand-500">&amp; Events</span>
+          </h1>
+
+          <p class="mt-4 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-base">
+            Discover our latest events and moments — workshops, competitions, outreach and everything
+            in between.
+          </p>
+
+          <span class="rule mt-7 bg-brand-500" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           WHAT WE DO
+      ============================================================= -->
+      <section class="bg-white py-16 lg:py-20">
+        <div class="container-x">
+          <div class="flex flex-wrap items-end justify-between gap-6">
+            <div class="max-w-xl" data-reveal>
+              <p class="eyebrow eyebrow-dash">What we do</p>
+              <h2 class="section-title">A year of learning by doing</h2>
+              <p class="section-lead">
+                Our calendar is built around four repeatable formats. Every session is free for
+                registered members, and beginners are always welcome.
+              </p>
+            </div>
+
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-outline btn-md" data-reveal style="--reveal-delay: 90ms" target="_blank" rel="noopener">
+              Join to attend
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <!-- Workshops -->
+            <article class="card-soft flex h-full flex-col p-6" data-reveal>
+              <span class="icon-bubble h-12 w-12" aria-hidden="true">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19.5V6.8A1.8 1.8 0 0 1 5.8 5H11v14.5H5.8A1.8 1.8 0 0 0 4 21.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 19.5V6.8A1.8 1.8 0 0 0 18.2 5H13v14.5h5.2A1.8 1.8 0 0 1 20 21.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 class="mt-5 text-[16.5px] font-semibold text-navy-900">Workshops &amp; Training</h3>
+              <p class="mt-2.5 text-[13.5px] leading-[1.7] text-slate-600">
+                Guided, hands-on sessions on networking, Linux, web security and ethical hacking — from
+                first terminal to first exploit.
+              </p>
+            </article>
+
+            <!-- CTFs -->
+            <article class="card-soft flex h-full flex-col p-6" data-reveal style="--reveal-delay: 80ms">
+              <span class="icon-bubble h-12 w-12" aria-hidden="true">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 4h8v5.2a4 4 0 0 1-8 0V4Z" stroke-linejoin="round"/><path d="M8 5.6H5.4v1.8A3.3 3.3 0 0 0 8.7 10.7M16 5.6h2.6v1.8a3.3 3.3 0 0 1-3.3 3.3M12 13.2V17M8.6 20.5h6.8" stroke-linecap="round"/></svg>
+              </span>
+              <h3 class="mt-5 text-[16.5px] font-semibold text-navy-900">CTF Competitions</h3>
+              <p class="mt-2.5 text-[13.5px] leading-[1.7] text-slate-600">
+                Team-based Capture The Flag challenges where members practise real offensive and
+                defensive skills under time pressure.
+              </p>
+            </article>
+
+            <!-- Outreach -->
+            <article class="card-soft flex h-full flex-col p-6" data-reveal style="--reveal-delay: 160ms">
+              <span class="icon-bubble h-12 w-12" aria-hidden="true">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2M12 3.4c2.3 2.4 3.6 5.4 3.6 8.6s-1.3 6.2-3.6 8.6c-2.3-2.4-3.6-5.4-3.6-8.6S9.7 5.8 12 3.4Z"/></svg>
+              </span>
+              <h3 class="mt-5 text-[16.5px] font-semibold text-navy-900">Awareness &amp; Outreach</h3>
+              <p class="mt-2.5 text-[13.5px] leading-[1.7] text-slate-600">
+                Campus and community campaigns on cyber hygiene, phishing, password safety and safe
+                digital habits.
+              </p>
+            </article>
+
+            <!-- Research -->
+            <article class="card-soft flex h-full flex-col p-6" data-reveal style="--reveal-delay: 240ms">
+              <span class="icon-bubble h-12 w-12" aria-hidden="true">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.3 3.5v5.1L4.6 17a2.4 2.4 0 0 0 2 3.5h10.8a2.4 2.4 0 0 0 2-3.5l-4.7-8.4V3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 3.5h8M7.2 13.4h9.6" stroke-linecap="round"/></svg>
+              </span>
+              <h3 class="mt-5 text-[16.5px] font-semibold text-navy-900">Research &amp; Projects</h3>
+              <p class="mt-2.5 text-[13.5px] leading-[1.7] text-slate-600">
+                Small teams work on security tooling, threat analysis and applied research, then present
+                at club demo days.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           EVENTS + TABS
+      ============================================================= -->
+      <section id="events" class="relative overflow-hidden bg-[#F6F9FE] py-16 lg:py-20">
+        <div class="dot-grid absolute right-0 top-20 h-40 w-56 text-brand-400/30" aria-hidden="true"></div>
+        <div class="absolute -left-32 bottom-10 h-80 w-80 rounded-full bg-brand-200/30 blur-[90px]" aria-hidden="true"></div>
+
+        <div class="container-x relative" data-tabs>
+          <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+            <div class="max-w-xl">
+              <p class="eyebrow eyebrow-dash">Events &amp; Gallery</p>
+              <h2 class="section-title">What's happening at UB CSC</h2>
+              <p class="section-lead">
+                Browse upcoming sessions, live challenges and recaps from past activities.
+              </p>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary btn-md">
+              Ask about an event
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <!-- Tabs -->
+          <div class="mt-9 flex flex-wrap items-center justify-between gap-4" data-reveal>
+            <div class="filter-tabs" role="tablist" aria-label="Event timeline">
+              <button
+                type="button"
+                class="filter-tab"
+                id="tab-upcoming"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-upcoming"
+                data-tab
+              >
+                Upcoming <span class="tab-count">3</span>
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                id="tab-ongoing"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-ongoing"
+                tabindex="-1"
+                data-tab
+              >
+                Ongoing <span class="tab-count">1</span>
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                id="tab-past"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-past"
+                tabindex="-1"
+                data-tab
+              >
+                Past Events <span class="tab-count">3</span>
+              </button>
+            </div>
+
+            <p class="text-[12px] text-slate-500">All times are West Africa Time (WAT, UTC+1).</p>
+          </div>
+
+          <!-- Upcoming -->
+          <div
+            class="mt-7"
+            id="panel-upcoming"
+            role="tabpanel"
+            aria-labelledby="tab-upcoming"
+            tabindex="0"
+            data-tab-panel
+          >
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              <!-- Event: workshop -->
+              <article class="card-light flex h-full flex-col p-5 transition hover:-translate-y-0.5 hover:shadow-card">
+                <div class="flex items-start gap-4">
+                  <div class="flex h-16 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-brand-gradient text-white shadow-pill">
+                    <span class="text-[9.5px] font-semibold uppercase tracking-[0.16em] opacity-80">Nov</span>
+                    <span class="mt-0.5 font-display text-xl font-bold leading-none">15</span>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <span class="pill pill-open">Registration open</span>
+                    <h3 class="mt-2.5 text-[16px] font-semibold leading-snug text-navy-900">
+                      Cybersecurity Workshop
+                    </h3>
+                    <p class="mt-2 text-[13px] leading-[1.65] text-slate-500">
+                      A practical introduction to threat modelling and secure browsing habits, with
+                      live demos.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-5 space-y-2 border-t border-navy-900/[0.07] pt-4 text-[12.5px] text-slate-500">
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6"/></svg>
+                    UB Campus, Main Hall
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.6" stroke-linecap="round"/></svg>
+                    9:00 AM – 12:00 PM
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7.5h16M4 12h16M4 16.5h10" stroke-linecap="round"/></svg>
+                    In person · Beginners welcome
+                  </p>
+                </div>
+
+                <div class="mt-auto pt-5">
+                  <a href="contact.html#message" class="btn btn-outline btn-sm w-full">
+                    Register your interest
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Event: CTF -->
+              <article class="card-light flex h-full flex-col p-5 transition hover:-translate-y-0.5 hover:shadow-card">
+                <div class="flex items-start gap-4">
+                  <div class="flex h-16 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-brand-gradient text-white shadow-pill">
+                    <span class="text-[9.5px] font-semibold uppercase tracking-[0.16em] opacity-80">Nov</span>
+                    <span class="mt-0.5 font-display text-xl font-bold leading-none">22</span>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <span class="pill pill-open">Registration open</span>
+                    <h3 class="mt-2.5 text-[16px] font-semibold leading-snug text-navy-900">
+                      CTF Challenge
+                    </h3>
+                    <p class="mt-2 text-[13px] leading-[1.65] text-slate-500">
+                      A beginner-friendly jeopardy-style Capture The Flag with categories across web,
+                      crypto and forensics.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-5 space-y-2 border-t border-navy-900/[0.07] pt-4 text-[12.5px] text-slate-500">
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.2 2.3 3.5 5.3 3.5 8.5s-1.3 6.2-3.5 8.5c-2.2-2.3-3.5-5.3-3.5-8.5S9.8 5.8 12 3.5Z"/></svg>
+                    Online
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.6" stroke-linecap="round"/></svg>
+                    2:00 PM – 6:00 PM
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M16 19v-1.4a3.6 3.6 0 0 0-3.6-3.6H6.6A3.6 3.6 0 0 0 3 17.6V19" stroke-linecap="round"/><circle cx="9.5" cy="7.6" r="3.6"/><path d="M20.5 19v-1.4a3.6 3.6 0 0 0-2.7-3.5" stroke-linecap="round"/></svg>
+                    Teams of 1–4
+                  </p>
+                </div>
+
+                <div class="mt-auto pt-5">
+                  <a href="contact.html#message" class="btn btn-outline btn-sm w-full">
+                    Register your interest
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Event: fair -->
+              <article class="card-light flex h-full flex-col p-5 transition hover:-translate-y-0.5 hover:shadow-card">
+                <div class="flex items-start gap-4">
+                  <div class="flex h-16 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-brand-gradient text-white shadow-pill">
+                    <span class="text-[9.5px] font-semibold uppercase tracking-[0.16em] opacity-80">Dec</span>
+                    <span class="mt-0.5 font-display text-xl font-bold leading-none">05</span>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <span class="pill pill-open">Registration open</span>
+                    <h3 class="mt-2.5 text-[16px] font-semibold leading-snug text-navy-900">
+                      Tech &amp; Innovation Fair
+                    </h3>
+                    <p class="mt-2 text-[13px] leading-[1.65] text-slate-500">
+                      Student projects, security demos and partner stands — our biggest showcase of the
+                      semester.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-5 space-y-2 border-t border-navy-900/[0.07] pt-4 text-[12.5px] text-slate-500">
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6"/></svg>
+                    UB Campus
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.6" stroke-linecap="round"/></svg>
+                    9:00 AM – 5:00 PM
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.8-4.5 4.2 1.2 6L12 16.7 6.6 19.6l1.2-6L3.3 9.4l6.1-.8L12 3Z" stroke-linejoin="round"/></svg>
+                    Open to all students
+                  </p>
+                </div>
+
+                <div class="mt-auto pt-5">
+                  <a href="partnerships.html" class="btn btn-outline btn-sm w-full">
+                    Partner with us
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Ongoing -->
+          <div
+            class="mt-7"
+            id="panel-ongoing"
+            role="tabpanel"
+            aria-labelledby="tab-ongoing"
+            tabindex="0"
+            data-tab-panel
+            hidden
+          >
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              <article class="card-light flex h-full flex-col p-5 transition hover:-translate-y-0.5 hover:shadow-card">
+                <div class="flex items-start gap-4">
+                  <div class="flex h-16 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-navy-900 text-white">
+                    <span class="text-[9.5px] font-semibold uppercase tracking-[0.16em] opacity-70">Nov</span>
+                    <span class="mt-0.5 font-display text-lg font-bold leading-none">08–29</span>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <span class="pill pill-live">In progress</span>
+                    <h3 class="mt-2.5 text-[16px] font-semibold leading-snug text-navy-900">
+                      CTF Training Series
+                    </h3>
+                    <p class="mt-2 text-[13px] leading-[1.65] text-slate-500">
+                      Four weekly practice sessions covering enumeration, web exploitation, cryptography
+                      and reporting. Drop in any week.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-5 space-y-2 border-t border-navy-900/[0.07] pt-4 text-[12.5px] text-slate-500">
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.2 2.3 3.5 5.3 3.5 8.5s-1.3 6.2-3.5 8.5c-2.2-2.3-3.5-5.3-3.5-8.5S9.8 5.8 12 3.5Z"/></svg>
+                    Online · Saturdays
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.6" stroke-linecap="round"/></svg>
+                    4:00 PM – 6:00 PM
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M16 19v-1.4a3.6 3.6 0 0 0-3.6-3.6H6.6A3.6 3.6 0 0 0 3 17.6V19" stroke-linecap="round"/><circle cx="9.5" cy="7.6" r="3.6"/><path d="M20.5 19v-1.4a3.6 3.6 0 0 0-2.7-3.5" stroke-linecap="round"/></svg>
+                    Members only
+                  </p>
+                </div>
+
+                <div class="mt-auto pt-5">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-primary btn-sm w-full" target="_blank" rel="noopener">
+                    Join the series
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+
+              <div class="flex items-center justify-center rounded-2xl border border-dashed border-navy-900/15 p-8 text-center md:col-span-1 lg:col-span-2">
+                <div>
+                  <span class="icon-bubble mx-auto" aria-hidden="true">
+                    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5M12 16h.01" stroke-linecap="round"/></svg>
+                  </span>
+                  <p class="mt-4 text-[14px] font-semibold text-navy-900">Nothing else running right now</p>
+                  <p class="mx-auto mt-1.5 max-w-sm text-[13px] leading-relaxed text-slate-500">
+                    New cohorts and study groups appear here while they are in progress. Check the
+                    upcoming tab so you don't miss the next one.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Past -->
+          <div
+            class="mt-7"
+            id="panel-past"
+            role="tabpanel"
+            aria-labelledby="tab-past"
+            tabindex="0"
+            data-tab-panel
+            hidden
+          >
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              <!-- Past event 1 -->
+              <article class="card-light flex h-full flex-col p-5">
+                <div class="flex items-start gap-4">
+                  <div class="flex h-16 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-navy-900/[0.05] text-slate-500">
+                    <span class="text-[9.5px] font-semibold uppercase tracking-[0.16em]">Oct</span>
+                    <span class="mt-0.5 font-display text-xl font-bold leading-none text-navy-900">18</span>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <span class="pill pill-past">Completed</span>
+                    <h3 class="mt-2.5 text-[16px] font-semibold leading-snug text-navy-900">
+                      Introduction to Ethical Hacking
+                    </h3>
+                    <p class="mt-2 text-[13px] leading-[1.65] text-slate-500">
+                      Reconnaissance, legal boundaries and a guided walkthrough of a first vulnerable
+                      lab machine.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-5 space-y-2 border-t border-navy-900/[0.07] pt-4 text-[12.5px] text-slate-500">
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6"/></svg>
+                    UB Campus, Amphitheatre 250
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M16 19v-1.4a3.6 3.6 0 0 0-3.6-3.6H6.6A3.6 3.6 0 0 0 3 17.6V19" stroke-linecap="round"/><circle cx="9.5" cy="7.6" r="3.6"/><path d="M20.5 19v-1.4a3.6 3.6 0 0 0-2.7-3.5" stroke-linecap="round"/></svg>
+                    120+ attendees
+                  </p>
+                </div>
+
+                <div class="mt-auto pt-5">
+                  <a href="#gallery" class="btn-link text-[13px]">
+                    View photos
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Past event 2 -->
+              <article class="card-light flex h-full flex-col p-5">
+                <div class="flex items-start gap-4">
+                  <div class="flex h-16 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-navy-900/[0.05] text-slate-500">
+                    <span class="text-[9.5px] font-semibold uppercase tracking-[0.16em]">Sep</span>
+                    <span class="mt-0.5 font-display text-xl font-bold leading-none text-navy-900">27</span>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <span class="pill pill-past">Completed</span>
+                    <h3 class="mt-2.5 text-[16px] font-semibold leading-snug text-navy-900">
+                      Digital Forensics Bootcamp
+                    </h3>
+                    <p class="mt-2 text-[13px] leading-[1.65] text-slate-500">
+                      A full-day bootcamp on disk imaging, artifact triage and writing a clean forensic
+                      report.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-5 space-y-2 border-t border-navy-900/[0.07] pt-4 text-[12.5px] text-slate-500">
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6"/></svg>
+                    UB Campus, Computer Lab
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M16 19v-1.4a3.6 3.6 0 0 0-3.6-3.6H6.6A3.6 3.6 0 0 0 3 17.6V19" stroke-linecap="round"/><circle cx="9.5" cy="7.6" r="3.6"/><path d="M20.5 19v-1.4a3.6 3.6 0 0 0-2.7-3.5" stroke-linecap="round"/></svg>
+                    45 participants
+                  </p>
+                </div>
+
+                <div class="mt-auto pt-5">
+                  <a href="#gallery" class="btn-link text-[13px]">
+                    View photos
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+
+              <!-- Past event 3 -->
+              <article class="card-light flex h-full flex-col p-5">
+                <div class="flex items-start gap-4">
+                  <div class="flex h-16 w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-navy-900/[0.05] text-slate-500">
+                    <span class="text-[9.5px] font-semibold uppercase tracking-[0.16em]">Aug</span>
+                    <span class="mt-0.5 font-display text-xl font-bold leading-none text-navy-900">30</span>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <span class="pill pill-past">Completed</span>
+                    <h3 class="mt-2.5 text-[16px] font-semibold leading-snug text-navy-900">
+                      Cyber Hygiene Outreach
+                    </h3>
+                    <p class="mt-2 text-[13px] leading-[1.65] text-slate-500">
+                      A community drive on password managers, phishing red flags and device backups in
+                      Buea.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="mt-5 space-y-2 border-t border-navy-900/[0.07] pt-4 text-[12.5px] text-slate-500">
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6"/></svg>
+                    Buea community
+                  </p>
+                  <p class="flex items-center gap-2">
+                    <svg class="h-3.5 w-3.5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M16 19v-1.4a3.6 3.6 0 0 0-3.6-3.6H6.6A3.6 3.6 0 0 0 3 17.6V19" stroke-linecap="round"/><circle cx="9.5" cy="7.6" r="3.6"/><path d="M20.5 19v-1.4a3.6 3.6 0 0 0-2.7-3.5" stroke-linecap="round"/></svg>
+                    200+ people reached
+                  </p>
+                </div>
+
+                <div class="mt-auto pt-5">
+                  <a href="#gallery" class="btn-link text-[13px]">
+                    View photos
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           GALLERY
+      ============================================================= -->
+      <section id="gallery" class="relative isolate overflow-hidden bg-navy-900 py-16 lg:py-20">
+        <div class="absolute -right-32 top-10 h-[420px] w-[420px] rounded-full bg-brand-600/15 blur-[120px]" aria-hidden="true"></div>
+        <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" aria-hidden="true"></div>
+
+        <div class="container-x relative">
+          <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+            <div class="max-w-xl">
+              <p class="eyebrow eyebrow-dash">Gallery</p>
+              <h2 class="mt-4 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+                Moments from our sessions
+              </h2>
+              <p class="mt-3 text-[15px] leading-relaxed text-slate-400">
+                Workshops, competitions and community meetups — captured by our members.
+              </p>
+            </div>
+
+            <a href="contact.html" class="btn btn-ghost btn-sm">
+              Submit a photo
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="mt-10 grid auto-rows-[168px] grid-cols-2 gap-3 sm:auto-rows-[196px] lg:grid-cols-4 lg:gap-4" data-reveal>
+            <a
+              href="assets/img/gallery-01.jpg"
+              class="gallery-tile col-span-2 row-span-2"
+              data-lightbox
+              data-caption="UB CSC members with the club banner at the University of Buea"
+            >
+              <img src="assets/img/gallery-01.jpg" alt="UB CSC members with the club banner at the University of Buea" loading="lazy" decoding="async" />
+              <span class="gallery-caption">
+                <span class="text-[12.5px] font-semibold text-white">Club showcase</span>
+                <span class="grid h-8 w-8 place-items-center rounded-full border border-white/25 bg-ink/40 text-white backdrop-blur" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm5 12 5 5" stroke-linecap="round"/></svg>
+                </span>
+              </span>
+            </a>
+
+            <a
+              href="assets/img/gallery-02.jpg"
+              class="gallery-tile"
+              data-lightbox
+              data-caption="Members working through a hands-on exercise"
+            >
+              <img src="assets/img/gallery-02.jpg" alt="UB CSC members working through a hands-on exercise" loading="lazy" decoding="async" />
+              <span class="gallery-caption">
+                <span class="text-[12px] font-semibold text-white">Hands-on practice</span>
+              </span>
+            </a>
+
+            <a
+              href="assets/img/gallery-03.jpg"
+              class="gallery-tile"
+              data-lightbox
+              data-caption="Members gathered after a training session"
+            >
+              <img src="assets/img/gallery-03.jpg" alt="UB CSC members gathered after a training session" loading="lazy" decoding="async" />
+              <span class="gallery-caption">
+                <span class="text-[12px] font-semibold text-white">Members</span>
+              </span>
+            </a>
+
+            <a
+              href="assets/img/gallery-04.jpg"
+              class="gallery-tile"
+              data-lightbox
+              data-caption="A workstation set up for a hands-on session"
+            >
+              <img src="assets/img/gallery-04.jpg" alt="A laptop and projector set up for a hands-on session" loading="lazy" decoding="async" />
+              <span class="gallery-caption">
+                <span class="text-[12px] font-semibold text-white">Hands-on labs</span>
+              </span>
+            </a>
+
+            <a
+              href="assets/img/gallery-05.jpg"
+              class="gallery-tile"
+              data-lightbox
+              data-caption="Members during a club session"
+            >
+              <img src="assets/img/gallery-05.jpg" alt="UB CSC members seated during a club session" loading="lazy" decoding="async" />
+              <span class="gallery-caption">
+                <span class="text-[12px] font-semibold text-white">Club session</span>
+              </span>
+            </a>
+
+            <a
+              href="assets/img/gallery-06.jpg"
+              class="gallery-tile col-span-2"
+              data-lightbox
+              data-caption="Members gathered with the club banner"
+            >
+              <img src="assets/img/gallery-06.jpg" alt="UB CSC members gathered with the club banner" loading="lazy" decoding="async" />
+              <span class="gallery-caption">
+                <span class="text-[12.5px] font-semibold text-white">Our community</span>
+                <span class="grid h-8 w-8 place-items-center rounded-full border border-white/25 bg-ink/40 text-white backdrop-blur" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm5 12 5 5" stroke-linecap="round"/></svg>
+                </span>
+              </span>
+            </a>
+
+            <a
+              href="assets/img/gallery-07.jpg"
+              class="gallery-tile col-span-2"
+              data-lightbox
+              data-caption="A facilitator leading a session"
+            >
+              <img src="assets/img/gallery-07.jpg" alt="A facilitator leading a session at the front of the room" loading="lazy" decoding="async" />
+              <span class="gallery-caption">
+                <span class="text-[12.5px] font-semibold text-white">Workshop session</span>
+                <span class="grid h-8 w-8 place-items-center rounded-full border border-white/25 bg-ink/40 text-white backdrop-blur" aria-hidden="true">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm5 12 5 5" stroke-linecap="round"/></svg>
+                </span>
+              </span>
+            </a>
+          </div>
+
+          <p class="mt-5 text-[12px] text-slate-500">
+            Select any photo to open it full size. Photos from UB CSC sessions at the University of
+            Buea.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CTA BANNER
+      ============================================================= -->
+      <section class="bg-white py-16 lg:py-20">
+        <div class="container-x">
+          <div class="relative isolate overflow-hidden rounded-[26px] bg-gradient-to-r from-[#04101F] via-[#06182F] to-[#0A2350] px-6 py-8 sm:px-9 lg:px-12 lg:py-10" data-reveal>
+            <!-- diagonal accents -->
+            <div class="absolute inset-y-0 right-0 -z-10 w-1/2 overflow-hidden" aria-hidden="true">
+              <div class="absolute -right-24 -top-32 h-[420px] w-[130px] -rotate-[26deg] bg-brand-600/35"></div>
+              <div class="absolute -right-4 -top-32 h-[420px] w-[70px] -rotate-[26deg] bg-brand-500/50"></div>
+              <div class="absolute right-40 -top-32 h-[420px] w-[1px] -rotate-[26deg] bg-white/10"></div>
+              <div class="absolute -right-10 bottom-0 h-40 w-40 rounded-full bg-brand-500/25 blur-[60px]"></div>
+            </div>
+
+            <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between md:gap-8">
+              <div class="flex items-center gap-5">
+                <img
+                  src="assets/icons/logo.png"
+                  alt=""
+                  width="384"
+                  height="384"
+                  class="hidden h-[68px] w-[68px] shrink-0 drop-shadow-[0_0_30px_rgba(47,107,255,.55)] sm:block"
+                />
+                <div>
+                  <h2 class="max-w-xl font-display text-[24px] font-extrabold leading-[1.2] tracking-tight text-white sm:text-[28px]">
+                    Never miss a session
+                  </h2>
+                  <p class="mt-2 max-w-md text-[13.5px] leading-relaxed text-slate-300">
+                    Register as a member to get event invitations, workshop material and CTF team
+                    placement.
+                  </p>
+                </div>
+              </div>
+
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-primary btn-lg shrink-0 self-start md:self-auto" target="_blank" rel="noopener">
+                Become a Member
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================================
+         FOOTER
+    ============================================================= -->
+    <footer class="bg-ink">
+      <div class="container-x pb-10 pt-14 lg:pt-16">
+        <div class="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-12 lg:gap-8">
+          <!-- Brand -->
+          <div class="col-span-2 sm:col-span-3 lg:col-span-3">
+            <a href="index.html" class="inline-flex items-center gap-2.5" aria-label="UB CSC — home">
+              <img src="assets/icons/logo-sm.png" alt="" width="96" height="96" class="h-10 w-10 shrink-0 select-none" />
+              <span class="leading-none">
+                <span class="block font-display text-[17px] font-extrabold tracking-tight text-white">UB CSC</span>
+                <span class="mt-1 block text-[8px] font-medium uppercase leading-[1.25] tracking-[0.13em] text-slate-500">University of Buea<br />Cybersecurity Club</span>
+              </span>
+            </a>
+
+            <p class="mt-5 max-w-xs text-[13px] leading-relaxed text-slate-400">
+              A student-driven cybersecurity community at the University of Buea — learning, building
+              and securing together.
+            </p>
+
+            <div class="mt-6 flex items-center gap-2">
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-slate-400 transition hover:border-brand-500/50 hover:bg-brand-500/10 hover:text-white" aria-label="UB CSC on X">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.2 2h6.4l4.4 5.8L18.9 2Zm-1.1 17.9h1.7L6.5 3.9H4.7l13.1 16Z"/></svg>
+              </a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-slate-400 transition hover:border-brand-500/50 hover:bg-brand-500/10 hover:text-white" aria-label="UB CSC on LinkedIn">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76v5.69h-4v-5.05c0-1.2-.02-2.75-1.75-2.75-1.75 0-2.02 1.3-2.02 2.66v5.14h-4v-11Z"/></svg>
+              </a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-slate-400 transition hover:border-brand-500/50 hover:bg-brand-500/10 hover:text-white" aria-label="UB CSC on Instagram">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-slate-400 transition hover:border-brand-500/50 hover:bg-brand-500/10 hover:text-white" aria-label="UB CSC on GitHub">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick links -->
+          <nav aria-label="Quick links" class="lg:col-span-2">
+            <h2 class="font-display text-[13px] font-semibold text-white">Quick Links</h2>
+            <ul class="mt-4 space-y-2.5 text-[13px]">
+              <li><a href="index.html" class="text-slate-400 transition hover:text-white">Home</a></li>
+              <li><a href="about.html" class="text-slate-400 transition hover:text-white">About Us</a></li>
+              <li><a href="activities.html" class="text-slate-400 transition hover:text-white">Activities</a></li>
+              <li><a href="activities.html#events" class="text-slate-400 transition hover:text-white">Events &amp; Gallery</a></li>
+              <li><a href="membership.html" class="text-slate-400 transition hover:text-white">Membership</a></li>
+            </ul>
+          </nav>
+
+          <!-- Resources -->
+          <nav aria-label="Resources" class="lg:col-span-2">
+            <h2 class="font-display text-[13px] font-semibold text-white">Resources</h2>
+            <ul class="mt-4 space-y-2.5 text-[13px]">
+              <li><a href="learning.html" class="text-slate-400 transition hover:text-white">Learning &amp; Research</a></li>
+              <li><a href="leadership.html" class="text-slate-400 transition hover:text-white">Leadership</a></li>
+              <li><a href="partnerships.html" class="text-slate-400 transition hover:text-white">Partnerships</a></li>
+              <li><a href="news.html" class="text-slate-400 transition hover:text-white">News &amp; Opportunities</a></li>
+            </ul>
+          </nav>
+
+          <!-- Contact -->
+          <div class="lg:col-span-2">
+            <h2 class="font-display text-[13px] font-semibold text-white">Contact Us</h2>
+            <ul class="mt-4 space-y-3 text-[13px]">
+              <li>
+                <a href="mailto:ub.cyberclub@gmail.com" class="flex items-start gap-2 text-slate-400 transition hover:text-white">
+                  <svg class="mt-0.5 h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span class="text-[12.5px] break-words">ub.cyberclub@gmail.com</span>
+                </a>
+              </li>
+              <li class="flex items-start gap-2 text-slate-400">
+                <svg class="mt-0.5 h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>University of Buea,<br />Cameroon</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="col-span-2 sm:col-span-3 lg:col-span-3">
+            <h2 class="font-display text-[13px] font-semibold text-white">Stay Updated</h2>
+            <p class="mt-4 text-[13px] leading-relaxed text-slate-400">Get the latest news and events.</p>
+            <form class="mt-4" data-newsletter novalidate>
+              <label for="footer-email" class="sr-only">Email address</label>
+              <div class="flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] p-1 pl-3.5 transition focus-within:border-brand-500/60">
+                <input
+                  id="footer-email"
+                  type="email"
+                  name="email"
+                  required
+                  placeholder="Your email address"
+                  class="w-full min-w-0 bg-transparent text-[12.5px] text-white placeholder:text-slate-500 focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-500 text-white transition hover:bg-brand-400"
+                  aria-label="Subscribe to the newsletter"
+                >
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+              <p data-newsletter-note class="mt-2 hidden text-[11.5px]" role="status"></p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/[0.07] pt-6 sm:flex-row">
+          <p class="text-[12px] text-slate-500">
+            © <span data-year>2026</span> UB CSC. All rights reserved.
+          </p>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-slate-600">
+            Innovate • Collaborate • Excellence
+          </p>
+          <div class="flex items-center gap-5 text-[12px] text-slate-500">
+            <a href="#" class="transition hover:text-white">Privacy Policy</a>
+            <a href="#" class="transition hover:text-white">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============================================================
+         GALLERY LIGHTBOX
+    ============================================================= -->
+    <div
+      class="lightbox"
+      data-lightbox-dialog
+      role="dialog"
+      aria-modal="true"
+      aria-label="Gallery photo viewer"
+      hidden
+    >
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close photo viewer">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke-linecap="round"/></svg>
+      </button>
+
+      <button type="button" class="lightbox-nav left-2 sm:left-6" data-lightbox-prev aria-label="Previous photo">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 6-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img
+          src="assets/img/gallery-01.jpg"
+          alt=""
+          class="mx-auto max-h-[70vh] w-auto max-w-full rounded-xl object-contain shadow-2xl"
+          data-lightbox-image
+        />
+        <figcaption class="flex items-center justify-between gap-4 px-1 text-[12.5px] text-slate-300">
+          <span data-lightbox-caption></span>
+          <span class="shrink-0 tabular-nums text-slate-500" data-lightbox-counter></span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav right-2 sm:right-6" data-lightbox-next aria-label="Next photo">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m10 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

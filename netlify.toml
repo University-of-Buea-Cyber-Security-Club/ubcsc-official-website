@@ -1,0 +1,18 @@
+# Netlify configuration for the UB CSC site.
+# The site is fully static (pre-compiled Tailwind), so no build step is needed —
+# Netlify only has to serve the `website/` directory.
+
+[build]
+  publish = "website"
+  command = ""
+
+# Long-cache the compiled assets; HTML is always revalidated.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

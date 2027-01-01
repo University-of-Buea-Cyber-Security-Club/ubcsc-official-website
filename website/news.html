@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>News & Opportunities — UB CSC | University of Buea Cybersecurity Club</title>
+    <meta
+      name="description"
+      content="Club announcements, event recaps, member achievements and current opportunities — CTF teams, internships, scholarships and volunteer roles at UB CSC."
+    />
+    <meta name="theme-color" content="#050A14" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="News & Opportunities — UB CSC" />
+    <meta
+      property="og:description"
+      content="Announcements, recaps, achievements and open opportunities from the University of Buea Cybersecurity Club."
+    />
+    <meta property="og:image" content="assets/img/news-hero.jpg" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Flag JS early so scroll-reveal styles only apply when JS can run -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+
+  <body class="bg-white">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-navy-900 focus:shadow-card"
+      >Skip to content</a
+    >
+
+    <!-- ============================================================
+         HEADER
+    ============================================================= -->
+    <header data-header class="site-header">
+      <div class="container-x flex h-[76px] items-center justify-between gap-4">
+        <!-- Logo -->
+        <a href="index.html" class="flex shrink-0 items-center gap-2.5" aria-label="UB CSC — home">
+          <img src="assets/icons/logo-sm.png" alt="" width="96" height="96" class="h-10 w-10 shrink-0 select-none" />
+          <span class="leading-none">
+            <span class="block font-display text-[17px] font-extrabold tracking-tight text-white">UB CSC</span>
+            <span class="mt-1 block text-[8px] font-medium uppercase leading-[1.25] tracking-[0.13em] text-slate-400"
+              >University of Buea<br />Cybersecurity Club</span
+            >
+          </span>
+        </a>
+
+        <!-- Desktop navigation -->
+        <nav aria-label="Primary" class="hidden lg:block">
+          <ul class="flex items-center">
+            <li>
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+
+            <li class="nav-item relative" data-nav-item>
+              <button type="button" class="nav-link" data-nav-toggle aria-haspopup="true" aria-expanded="false">
+                About
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-panel" role="group">
+                <a href="about.html">About Us</a>
+                <a href="leadership.html">Leadership &amp; Members</a>
+                <a href="about.html#structure">Our Structure</a>
+              </div>
+            </li>
+
+            <li class="nav-item relative" data-nav-item>
+              <button type="button" class="nav-link" data-nav-toggle aria-haspopup="true" aria-expanded="false">
+                Activities
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-panel" role="group">
+                <a href="activities.html">Activities</a>
+                <a href="activities.html#events">Events &amp; Gallery</a>
+                <a href="learning.html">Learning &amp; Research</a>
+              </div>
+            </li>
+
+            <li class="nav-item relative" data-nav-item>
+              <button type="button" class="nav-link" data-nav-toggle aria-haspopup="true" aria-expanded="false">
+                Learning
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-panel" role="group">
+                <a href="learning.html">Learning Tracks</a>
+                <a href="learning.html#resources">Resources</a>
+                <a href="learning.html#research">Research &amp; Projects</a>
+              </div>
+            </li>
+
+            <li class="nav-item relative" data-nav-item>
+              <button type="button" class="nav-link" data-nav-toggle aria-haspopup="true" aria-expanded="false">
+                Members
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="nav-panel" role="group">
+                <a href="leadership.html">Current Executives</a>
+                <a href="leadership.html#past">Past Presidents</a>
+                <a href="membership.html">Become a Member</a>
+              </div>
+            </li>
+
+            <li><a href="partnerships.html" class="nav-link">Partnerships</a></li>
+            <li><a href="news.html" class="nav-link is-current" aria-current="page">News</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-primary btn-sm hidden sm:inline-flex" target="_blank" rel="noopener">
+            Join Us
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+
+          <!-- Mobile menu toggle -->
+          <button
+            type="button"
+            class="inline-grid h-10 w-10 place-items-center rounded-full border border-white/10 text-white transition hover:bg-white/10 lg:hidden"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <svg data-icon-open class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+            <svg data-icon-close class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div
+        id="mobile-menu"
+        data-mobile-menu
+        class="hidden h-[calc(100dvh-76px)] overflow-y-auto border-t border-white/[0.06] bg-ink lg:hidden"
+      >
+        <nav aria-label="Mobile" class="container-x pb-8 pt-2">
+          <a href="index.html" class="mobile-link">Home</a>
+
+          <details class="group border-b border-white/[0.06]">
+            <summary class="mobile-link cursor-pointer list-none">
+              About
+              <svg class="h-4 w-4 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-3 pl-3">
+              <a href="about.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">About Us</a>
+              <a href="leadership.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Leadership &amp; Members</a>
+              <a href="about.html#structure" class="block py-2.5 text-sm text-slate-400 hover:text-white">Our Structure</a>
+            </div>
+          </details>
+
+          <details class="group border-b border-white/[0.06]">
+            <summary class="mobile-link cursor-pointer list-none">
+              Activities
+              <svg class="h-4 w-4 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-3 pl-3">
+              <a href="activities.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Activities</a>
+              <a href="activities.html#events" class="block py-2.5 text-sm text-slate-400 hover:text-white">Events &amp; Gallery</a>
+              <a href="learning.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Learning &amp; Research</a>
+            </div>
+          </details>
+
+          <details class="group border-b border-white/[0.06]">
+            <summary class="mobile-link cursor-pointer list-none">
+              Learning
+              <svg class="h-4 w-4 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-3 pl-3">
+              <a href="learning.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Learning Tracks</a>
+              <a href="learning.html#resources" class="block py-2.5 text-sm text-slate-400 hover:text-white">Resources</a>
+              <a href="learning.html#research" class="block py-2.5 text-sm text-slate-400 hover:text-white">Research &amp; Projects</a>
+            </div>
+          </details>
+
+          <details class="group border-b border-white/[0.06]">
+            <summary class="mobile-link cursor-pointer list-none">
+              Members
+              <svg class="h-4 w-4 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-3 pl-3">
+              <a href="leadership.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Current Executives</a>
+              <a href="leadership.html#past" class="block py-2.5 text-sm text-slate-400 hover:text-white">Past Presidents</a>
+              <a href="membership.html" class="block py-2.5 text-sm text-slate-400 hover:text-white">Become a Member</a>
+            </div>
+          </details>
+
+          <a href="partnerships.html" class="mobile-link">Partnerships</a>
+          <a href="news.html" class="mobile-link text-white" aria-current="page">News</a>
+          <a href="contact.html" class="mobile-link">Contact</a>
+
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-primary btn-md mt-6 w-full" target="_blank" rel="noopener">
+            Join Us
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============================================================
+           PAGE HERO
+      ============================================================= -->
+      <section class="relative isolate overflow-hidden bg-ink">
+        <div class="absolute inset-0 -z-10">
+          <img
+            src="assets/img/news-hero.jpg"
+            alt=""
+            class="h-full w-full object-cover object-center"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/88 to-ink/30"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/25 to-ink/60"></div>
+          <div class="hero-grid absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_65%_45%,black,transparent_75%)]"></div>
+          <div class="absolute -right-24 top-0 h-[420px] w-[420px] rounded-full bg-brand-600/25 blur-[120px]"></div>
+        </div>
+
+        <div class="container-x relative py-16 sm:py-20 lg:py-[92px]">
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-2 text-[12.5px] text-slate-400">
+              <li>
+                <a href="index.html" class="flex items-center gap-1.5 transition hover:text-white">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m3.5 10.6 8.5-7 8.5 7V20a1 1 0 0 1-1 1h-5v-6h-5v6h-5a1 1 0 0 1-1-1v-9.4Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Home
+                </a>
+              </li>
+              <li aria-hidden="true" class="text-slate-600">
+                <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 5 7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </li>
+              <li><span class="font-medium text-white" aria-current="page">News & Opportunities</span></li>
+            </ol>
+          </nav>
+
+          <h1
+            class="mt-6 max-w-3xl font-display text-[42px] font-extrabold leading-[1.05] tracking-tight text-white text-shadow-hero sm:text-[54px] lg:text-[62px]"
+          >
+            News &amp; <span class="text-brand-500">Opportunities</span>
+          </h1>
+
+          <p class="mt-4 max-w-xl text-[15px] leading-relaxed text-slate-300 sm:text-base">
+            What the club is doing, what members have achieved and what is open to you right now.
+          </p>
+
+          <span class="rule mt-7 bg-brand-500" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           FEATURED STORY
+      ============================================================= -->
+      <section class="relative isolate overflow-hidden bg-[#F6F9FE] py-16 lg:py-20">
+        <div class="dot-grid absolute right-0 top-16 -z-10 hidden h-40 w-56 text-brand-400/40 lg:block" aria-hidden="true"></div>
+        <div class="absolute -left-32 bottom-0 -z-10 h-80 w-80 rounded-full bg-brand-200/30 blur-[90px]" aria-hidden="true"></div>
+
+        <div class="container-x">
+          <div class="flex flex-wrap items-end justify-between gap-4" data-reveal>
+            <div>
+              <p class="eyebrow eyebrow-dash">Latest</p>
+              <h2 class="mt-3 font-display text-[28px] font-extrabold leading-[1.12] tracking-tight text-navy-900 sm:text-[34px]">
+                From the club
+              </h2>
+            </div>
+            <p class="text-[12px] text-slate-500">Draft stories — published after executive review.</p>
+          </div>
+
+          <article class="mt-8 overflow-hidden rounded-[26px] bg-navy-900 shadow-[0_40px_80px_-60px_rgba(4,7,15,.9)]" data-reveal>
+            <div class="grid lg:grid-cols-2">
+              <div class="relative min-h-[240px] lg:min-h-full">
+                <img
+                  src="assets/img/news-feature.jpg"
+                  alt="UB CSC members at a club session"
+                  width="1240"
+                  height="900"
+                  class="absolute inset-0 h-full w-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/30 to-transparent lg:bg-gradient-to-r" aria-hidden="true"></div>
+              </div>
+
+              <div class="relative p-7 sm:p-9 lg:p-11">
+                <div class="flex flex-wrap items-center gap-3">
+                  <span class="pill pill-dark">Announcement</span>
+                  <time datetime="2026-11-12" class="text-[12px] text-slate-400">12 November 2026</time>
+                </div>
+
+                <h3 class="mt-5 font-display text-[24px] font-extrabold leading-[1.2] tracking-tight text-white sm:text-[28px]">
+                  Learning tracks open for the 2026/27 session
+                </h3>
+                <p class="mt-4 text-[14px] leading-[1.75] text-slate-300">
+                  Six tracks are running this session, from security fundamentals through to applied
+                  research. New members can join a fundamentals group at any point in the semester;
+                  specialist tracks open after the first three weeks.
+                </p>
+                <p class="mt-3 text-[14px] leading-[1.75] text-slate-300">
+                  If you have been waiting to start, this is the moment — bring a laptop and curiosity.
+                  No prior experience is assumed.
+                </p>
+
+                <div class="mt-7 flex flex-wrap gap-3">
+                  <a href="learning.html#tracks" class="btn btn-primary btn-md">
+                    See the tracks
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-ghost btn-md" target="_blank" rel="noopener">Apply to join</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           NEWS GRID
+      ============================================================= -->
+      <section id="stories" class="bg-white py-16 lg:py-20">
+        <div class="container-x">
+          <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+            <div class="max-w-xl">
+              <p class="eyebrow eyebrow-dash">Club News</p>
+              <h2 class="section-title">Announcements &amp; recaps</h2>
+              <p class="section-lead">
+                Short updates on sessions, competitions and the people behind them.
+              </p>
+            </div>
+
+            <a href="contact.html" class="btn btn-outline btn-md">
+              Submit a story
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="card-light flex h-full flex-col overflow-hidden" data-reveal>
+              <img src="assets/img/news-01.jpg" alt="UB CSC members during a club session" width="1240" height="820" class="aspect-[16/10] w-full object-cover" loading="lazy" decoding="async" />
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="pill pill-live">Recap</span>
+                  <time datetime="2026-10-30" class="text-[11.5px] text-slate-400">30 October 2026</time>
+                </div>
+                <h3 class="mt-3 text-[16px] font-semibold leading-snug text-navy-900">First-timers take the top three at the campus CTF</h3>
+                <p class="mt-2 text-[13px] leading-[1.7] text-slate-600">
+                  Three teams formed entirely from this session's intake finished ahead of returning
+                  squads in a four-hour jeopardy event.
+                </p>
+                <a href="#opportunities" class="mt-auto pt-4 text-[12.5px] font-semibold text-brand-600 transition hover:text-brand-700">Join the next CTF team →</a>
+              </div>
+            </article>
+
+            <article class="card-light flex h-full flex-col overflow-hidden" data-reveal style="--reveal-delay: 70ms">
+              <img src="assets/img/news-02.jpg" alt="Members attending a cybersecurity workshop" width="1240" height="820" class="aspect-[16/10] w-full object-cover" loading="lazy" decoding="async" />
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="pill pill-past">Workshop</span>
+                  <time datetime="2026-10-18" class="text-[11.5px] text-slate-400">18 October 2026</time>
+                </div>
+                <h3 class="mt-3 text-[16px] font-semibold leading-snug text-navy-900">Hardening clinic: 40 laptops, one afternoon</h3>
+                <p class="mt-2 text-[13px] leading-[1.7] text-slate-600">
+                  Members walked through disk encryption, updates, password managers and backups — then
+                  applied it to their own machines on the spot.
+                </p>
+                <a href="learning.html#resources" class="mt-auto pt-4 text-[12.5px] font-semibold text-brand-600 transition hover:text-brand-700">Get the checklist →</a>
+              </div>
+            </article>
+
+            <article class="card-light flex h-full flex-col overflow-hidden" data-reveal style="--reveal-delay: 140ms">
+              <img src="assets/img/news-03.jpg" alt="UB CSC members collaborating at a club session" width="1240" height="820" class="aspect-[16/10] w-full object-cover" loading="lazy" decoding="async" />
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="pill pill-open">Achievement</span>
+                  <time datetime="2026-09-24" class="text-[11.5px] text-slate-400">24 September 2026</time>
+                </div>
+                <h3 class="mt-3 text-[16px] font-semibold leading-snug text-navy-900">Two members selected for a national security academy</h3>
+                <p class="mt-2 text-[13px] leading-[1.7] text-slate-600">
+                  Both started in the fundamentals track last session and now mentor newer members
+                  while they study.
+                </p>
+                <a href="leadership.html#members" class="mt-auto pt-4 text-[12.5px] font-semibold text-brand-600 transition hover:text-brand-700">Meet our members →</a>
+              </div>
+            </article>
+
+            <article class="card-light flex h-full flex-col overflow-hidden" data-reveal>
+              <img src="assets/img/news-04.jpg" alt="A facilitator presenting during a club session" width="1240" height="820" class="aspect-[16/10] w-full object-cover" loading="lazy" decoding="async" />
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="pill pill-past">Event</span>
+                  <time datetime="2026-09-06" class="text-[11.5px] text-slate-400">6 September 2026</time>
+                </div>
+                <h3 class="mt-3 text-[16px] font-semibold leading-snug text-navy-900">Club stand draws a crowd at the Tech &amp; Innovation Fair</h3>
+                <p class="mt-2 text-[13px] leading-[1.7] text-slate-600">
+                  Live phishing demos and a lock-picking table turned into the club's busiest outreach
+                  day of the year.
+                </p>
+                <a href="activities.html#gallery" class="mt-auto pt-4 text-[12.5px] font-semibold text-brand-600 transition hover:text-brand-700">See the gallery →</a>
+              </div>
+            </article>
+
+            <article class="card-light flex h-full flex-col overflow-hidden" data-reveal style="--reveal-delay: 70ms">
+              <img src="assets/img/news-05.jpg" alt="UB CSC members during a club session" width="1240" height="820" class="aspect-[16/10] w-full object-cover" loading="lazy" decoding="async" />
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="pill pill-live">Project</span>
+                  <time datetime="2026-08-21" class="text-[11.5px] text-slate-400">21 August 2026</time>
+                </div>
+                <h3 class="mt-3 text-[16px] font-semibold leading-snug text-navy-900">Detection lab passes its first reproducibility test</h3>
+                <p class="mt-2 text-[13px] leading-[1.7] text-slate-600">
+                  A second team rebuilt the lab from the written guide and reproduced every result — the
+                  project's first real milestone.
+                </p>
+                <a href="learning.html#research" class="mt-auto pt-4 text-[12.5px] font-semibold text-brand-600 transition hover:text-brand-700">Read about the project →</a>
+              </div>
+            </article>
+
+            <article class="card-light flex h-full flex-col overflow-hidden" data-reveal style="--reveal-delay: 140ms">
+              <img src="assets/img/news-06.jpg" alt="UB CSC members at a club session" width="1240" height="820" class="aspect-[16/10] w-full object-cover" loading="lazy" decoding="async" />
+              <div class="flex flex-1 flex-col p-5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="pill pill-past">Club</span>
+                  <time datetime="2026-07-15" class="text-[11.5px] text-slate-400">15 July 2026</time>
+                </div>
+                <h3 class="mt-3 text-[16px] font-semibold leading-snug text-navy-900">New executive takes office for 2026/27</h3>
+                <p class="mt-2 text-[13px] leading-[1.7] text-slate-600">
+                  The handover briefing covered budgets, the lab inventory and the state of every
+                  project — all documented for the incoming team.
+                </p>
+                <a href="leadership.html#executive" class="mt-auto pt-4 text-[12.5px] font-semibold text-brand-600 transition hover:text-brand-700">Meet the executive →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           OPPORTUNITIES
+      ============================================================= -->
+      <section id="opportunities" class="relative overflow-hidden bg-[#F6F9FE] py-16 lg:py-20">
+        <div class="dot-grid absolute -left-6 bottom-10 h-32 w-48 text-brand-400/30" aria-hidden="true"></div>
+
+        <div class="container-x">
+          <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+            <div class="max-w-xl">
+              <p class="eyebrow eyebrow-dash">Opportunities</p>
+              <h2 class="section-title">Open to members now</h2>
+              <p class="section-lead">
+                Roles, teams and calls for participation. Deadlines are shown in West Africa Time.
+              </p>
+            </div>
+
+            <span class="pill pill-open">Updated weekly</span>
+          </div>
+
+          <div class="mt-9 space-y-4">
+            <article class="card-light flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:gap-6 sm:p-6" data-reveal>
+              <div class="flex items-center gap-4 sm:w-40 sm:shrink-0">
+                <div class="flex h-14 w-12 flex-col items-center justify-center rounded-xl bg-brand-gradient text-white shadow-pill">
+                  <span class="text-[9px] font-semibold uppercase tracking-[0.16em] opacity-80">Dec</span>
+                  <span class="mt-0.5 font-display text-lg font-bold leading-none">05</span>
+                </div>
+                <span class="pill pill-open">Open</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <h3 class="text-[16px] font-semibold text-navy-900">CTF team — two places left</h3>
+                <p class="mt-1.5 text-[13px] leading-[1.7] text-slate-600">
+                  Joining the inter-university squad for the December qualifier. Beginners welcome;
+                  commitment is two practice evenings.
+                </p>
+              </div>
+              <a href="contact.html" class="btn btn-outline btn-sm shrink-0 self-start sm:self-auto">Register interest</a>
+            </article>
+
+            <article class="card-light flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:gap-6 sm:p-6" data-reveal style="--reveal-delay: 60ms">
+              <div class="flex items-center gap-4 sm:w-40 sm:shrink-0">
+                <div class="flex h-14 w-12 flex-col items-center justify-center rounded-xl bg-brand-gradient text-white shadow-pill">
+                  <span class="text-[9px] font-semibold uppercase tracking-[0.16em] opacity-80">Dec</span>
+                  <span class="mt-0.5 font-display text-lg font-bold leading-none">15</span>
+                </div>
+                <span class="pill pill-open">Open</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <h3 class="text-[16px] font-semibold text-navy-900">Membership intake closes</h3>
+                <p class="mt-1.5 text-[13px] leading-[1.7] text-slate-600">
+                  Applications for the current intake close on this date. Late applications are
+                  considered for the next window.
+                </p>
+              </div>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-primary btn-sm shrink-0 self-start sm:self-auto" target="_blank" rel="noopener">Apply now</a>
+            </article>
+
+            <article class="card-light flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:gap-6 sm:p-6" data-reveal style="--reveal-delay: 120ms">
+              <div class="flex items-center gap-4 sm:w-40 sm:shrink-0">
+                <div class="flex h-14 w-12 flex-col items-center justify-center rounded-xl bg-brand-gradient text-white shadow-pill">
+                  <span class="text-[9px] font-semibold uppercase tracking-[0.16em] opacity-80">Jan</span>
+                  <span class="mt-0.5 font-display text-lg font-bold leading-none">12</span>
+                </div>
+                <span class="pill pill-live">Upcoming</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <h3 class="text-[16px] font-semibold text-navy-900">Project teams form for the new semester</h3>
+                <p class="mt-1.5 text-[13px] leading-[1.7] text-slate-600">
+                  Three project briefs will be published, including the campus phishing awareness
+                  study. Team leads are chosen from volunteers.
+                </p>
+              </div>
+              <a href="learning.html#research" class="btn btn-outline btn-sm shrink-0 self-start sm:self-auto">See projects</a>
+            </article>
+
+            <article class="card-light flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:gap-6 sm:p-6" data-reveal style="--reveal-delay: 180ms">
+              <div class="flex items-center gap-4 sm:w-40 sm:shrink-0">
+                <div class="flex h-14 w-12 flex-col items-center justify-center rounded-xl bg-brand-gradient text-white shadow-pill">
+                  <span class="text-[9px] font-semibold uppercase tracking-[0.16em] opacity-80">Jan</span>
+                  <span class="mt-0.5 font-display text-lg font-bold leading-none">30</span>
+                </div>
+                <span class="pill pill-live">Upcoming</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <h3 class="text-[16px] font-semibold text-navy-900">Workshop facilitators wanted</h3>
+                <p class="mt-1.5 text-[13px] leading-[1.7] text-slate-600">
+                  Members with a topic they can teach in 45 minutes are invited to propose a session.
+                  Support with slides and dry-runs is provided.
+                </p>
+              </div>
+              <a href="contact.html" class="btn btn-outline btn-sm shrink-0 self-start sm:self-auto">Propose a session</a>
+            </article>
+          </div>
+
+          <p class="mt-6 text-[12px] leading-relaxed text-slate-500">
+            Dates and vacancies are illustrative until confirmed by the executive. External
+            opportunities are shared only after they have been checked.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           MEDIA / PRESS NOTE
+      ============================================================= -->
+      <section class="bg-white py-16 lg:py-20">
+        <div class="container-x">
+          <div class="grid items-center gap-8 rounded-[26px] border border-navy-900/[0.07] bg-[#F8FAFF] p-7 sm:p-9 lg:grid-cols-12 lg:p-11" data-reveal>
+            <div class="lg:col-span-8">
+              <p class="eyebrow eyebrow-dash">For Media &amp; Partners</p>
+              <h2 class="mt-3 font-display text-[24px] font-extrabold leading-[1.18] tracking-tight text-navy-900 sm:text-[28px]">
+                Writing about the club?
+              </h2>
+              <p class="mt-3 max-w-2xl text-[14px] leading-[1.75] text-slate-600">
+                We can provide a short club description, approved photography and a quote from the
+                executive. Please contact us before publishing member names or images.
+              </p>
+            </div>
+            <div class="lg:col-span-4 lg:text-right">
+              <a href="contact.html" class="btn btn-primary btn-md">
+                Media enquiries
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           CTA BANNER
+      ============================================================= -->
+      <section class="bg-white pb-16 pt-4 lg:pb-20">
+        <div class="container-x">
+          <div class="relative isolate overflow-hidden rounded-[26px] bg-gradient-to-r from-[#04101F] via-[#06182F] to-[#0A2350] px-6 py-8 sm:px-9 lg:px-12 lg:py-10" data-reveal>
+            <!-- diagonal accents -->
+            <div class="absolute inset-y-0 right-0 -z-10 w-1/2 overflow-hidden" aria-hidden="true">
+              <div class="absolute -right-24 -top-32 h-[420px] w-[130px] -rotate-[26deg] bg-brand-600/35"></div>
+              <div class="absolute -right-4 -top-32 h-[420px] w-[70px] -rotate-[26deg] bg-brand-500/50"></div>
+              <div class="absolute right-40 -top-32 h-[420px] w-[1px] -rotate-[26deg] bg-white/10"></div>
+              <div class="absolute -right-10 bottom-0 h-40 w-40 rounded-full bg-brand-500/25 blur-[60px]"></div>
+            </div>
+
+            <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between md:gap-8">
+              <div class="flex items-center gap-5">
+                <img
+                  src="assets/icons/logo.png"
+                  alt=""
+                  width="384"
+                  height="384"
+                  class="hidden h-[68px] w-[68px] shrink-0 drop-shadow-[0_0_30px_rgba(47,107,255,.55)] sm:block"
+                />
+                <div>
+                  <h2 class="max-w-xl font-display text-[24px] font-extrabold leading-[1.2] tracking-tight text-white sm:text-[28px]">
+                    Never Miss an Update
+                  </h2>
+                  <p class="mt-2 max-w-md text-[13.5px] leading-relaxed text-slate-300">
+                    Members get session dates, competition calls and openings first — join the club or follow our channels.
+                  </p>
+                </div>
+              </div>
+
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSeuczPvdHlldVprGlb4Z7CRm8W9bGjDAuyyxZxdkqBIS28rwQ/viewform" class="btn btn-primary btn-lg shrink-0 self-start md:self-auto" target="_blank" rel="noopener">
+                Join the Club
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ============================================================
+         FOOTER
+    ============================================================= -->
+    <footer class="bg-ink">
+      <div class="container-x pb-10 pt-14 lg:pt-16">
+        <div class="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-12 lg:gap-8">
+          <!-- Brand -->
+          <div class="col-span-2 sm:col-span-3 lg:col-span-3">
+            <a href="index.html" class="inline-flex items-center gap-2.5" aria-label="UB CSC — home">
+              <img src="assets/icons/logo-sm.png" alt="" width="96" height="96" class="h-10 w-10 shrink-0 select-none" />
+              <span class="leading-none">
+                <span class="block font-display text-[17px] font-extrabold tracking-tight text-white">UB CSC</span>
+                <span class="mt-1 block text-[8px] font-medium uppercase leading-[1.25] tracking-[0.13em] text-slate-500">University of Buea<br />Cybersecurity Club</span>
+              </span>
+            </a>
+
+            <p class="mt-5 max-w-xs text-[13px] leading-relaxed text-slate-400">
+              A student-driven cybersecurity community at the University of Buea — learning, building
+              and securing together.
+            </p>
+
+            <div class="mt-6 flex items-center gap-2">
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-slate-400 transition hover:border-brand-500/50 hover:bg-brand-500/10 hover:text-white" aria-label="UB CSC on X">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.2 2h6.4l4.4 5.8L18.9 2Zm-1.1 17.9h1.7L6.5 3.9H4.7l13.1 16Z"/></svg>
+              </a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-slate-400 transition hover:border-brand-500/50 hover:bg-brand-500/10 hover:text-white" aria-label="UB CSC on LinkedIn">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76v5.69h-4v-5.05c0-1.2-.02-2.75-1.75-2.75-1.75 0-2.02 1.3-2.02 2.66v5.14h-4v-11Z"/></svg>
+              </a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-slate-400 transition hover:border-brand-500/50 hover:bg-brand-500/10 hover:text-white" aria-label="UB CSC on Instagram">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-white/10 text-slate-400 transition hover:border-brand-500/50 hover:bg-brand-500/10 hover:text-white" aria-label="UB CSC on GitHub">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick links -->
+          <nav aria-label="Quick links" class="lg:col-span-2">
+            <h2 class="font-display text-[13px] font-semibold text-white">Quick Links</h2>
+            <ul class="mt-4 space-y-2.5 text-[13px]">
+              <li><a href="index.html" class="text-slate-400 transition hover:text-white">Home</a></li>
+              <li><a href="about.html" class="text-slate-400 transition hover:text-white">About Us</a></li>
+              <li><a href="activities.html" class="text-slate-400 transition hover:text-white">Activities</a></li>
+              <li><a href="activities.html" class="text-slate-400 transition hover:text-white">Events &amp; Gallery</a></li>
+              <li><a href="membership.html" class="text-slate-400 transition hover:text-white">Membership</a></li>
+            </ul>
+          </nav>
+
+          <!-- Resources -->
+          <nav aria-label="Resources" class="lg:col-span-2">
+            <h2 class="font-display text-[13px] font-semibold text-white">Resources</h2>
+            <ul class="mt-4 space-y-2.5 text-[13px]">
+              <li><a href="learning.html" class="text-slate-400 transition hover:text-white">Learning &amp; Research</a></li>
+              <li><a href="leadership.html" class="text-slate-400 transition hover:text-white">Leadership</a></li>
+              <li><a href="partnerships.html" class="text-slate-400 transition hover:text-white">Partnerships</a></li>
+              <li><a href="news.html" class="text-slate-400 transition hover:text-white">News &amp; Opportunities</a></li>
+            </ul>
+          </nav>
+
+          <!-- Contact -->
+          <div class="lg:col-span-2">
+            <h2 class="font-display text-[13px] font-semibold text-white">Contact Us</h2>
+            <ul class="mt-4 space-y-3 text-[13px]">
+              <li>
+                <a href="mailto:ub.cyberclub@gmail.com" class="flex items-start gap-2 text-slate-400 transition hover:text-white">
+                  <svg class="mt-0.5 h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span class="text-[12.5px] break-words">ub.cyberclub@gmail.com</span>
+                </a>
+              </li>
+              <li class="flex items-start gap-2 text-slate-400">
+                <svg class="mt-0.5 h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>University of Buea,<br />Cameroon</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="col-span-2 sm:col-span-3 lg:col-span-3">
+            <h2 class="font-display text-[13px] font-semibold text-white">Stay Updated</h2>
+            <p class="mt-4 text-[13px] leading-relaxed text-slate-400">Get the latest news and events.</p>
+            <form class="mt-4" data-newsletter novalidate>
+              <label for="footer-email" class="sr-only">Email address</label>
+              <div class="flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] p-1 pl-3.5 transition focus-within:border-brand-500/60">
+                <input
+                  id="footer-email"
+                  type="email"
+                  name="email"
+                  required
+                  placeholder="Your email address"
+                  class="w-full min-w-0 bg-transparent text-[12.5px] text-white placeholder:text-slate-500 focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-500 text-white transition hover:bg-brand-400"
+                  aria-label="Subscribe to the newsletter"
+                >
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+              <p data-newsletter-note class="mt-2 hidden text-[11.5px]" role="status"></p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/[0.07] pt-6 sm:flex-row">
+          <p class="text-[12px] text-slate-500">
+            © <span data-year>2026</span> UB CSC. All rights reserved.
+          </p>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-slate-600">
+            Innovate • Collaborate • Excellence
+          </p>
+          <div class="flex items-center gap-5 text-[12px] text-slate-500">
+            <a href="#" class="transition hover:text-white">Privacy Policy</a>
+            <a href="#" class="transition hover:text-white">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
